@@ -1,6 +1,6 @@
 # Inverter Lab MATLAB Package
 
-This folder is a colleague-friendly MATLAB package for the Uppsala University Power Electronics II inverter lab data.
+This folder is a MATLAB package for the Uppsala University Power Electronics II inverter lab data.
 
 It contains:
 - the core analysis scripts
