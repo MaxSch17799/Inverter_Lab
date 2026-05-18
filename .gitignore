@@ -1,0 +1,9 @@
+generated_figures_png/*
+generated_figures_svg/*
+figure_manifest.csv
+extracted_values.csv
+*.asv
+*.fig
+
+!generated_figures_png/.gitkeep
+!generated_figures_svg/.gitkeep
